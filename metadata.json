@@ -1,0 +1,6 @@
+{
+  "name": "Smart College Management System",
+  "description": "Centralized academic management portal with role-based dashboards for HOD, Faculty, Students, Administrative Office, and Placement Officers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
